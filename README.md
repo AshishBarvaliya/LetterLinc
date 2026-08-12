@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <img src="public/logo.png" alt="LetterLinc logo" height="100" />
   <h1 align="center">LetterLinc</h1>
@@ -20,7 +22,7 @@ LetterLinc is a cutting-edge SaaS application designed to streamline the cover l
 - **PDF Extraction and Analysis**: Extract and analyze text from uploaded resumes, storing the data for optimized cover letter creation.
 - **Save, Export, and Edit**: Save your cover letters, export them as PDFs, or make further edits as needed.
 - **User Accounts**: Sign up for an account to manage your cover letters, allowing for easy access and modifications.
-- **Vector Data Storage**: Employ Pincone Vector Store to maintain and utilize embedding data from resumes, enhancing the relevancy of generated cover letters.
+- **Vector Data Storage**: Employ Pinecone Vector Store to maintain and utilize embedding data from resumes, enhancing the relevancy of generated cover letters.
 
 ## Technology Stack
 
